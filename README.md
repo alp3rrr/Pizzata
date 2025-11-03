@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🍕 Pizzata - Modern Food Ordering Platform
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-14.2.3-black)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-18-blue)](https://reactjs.org/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38B2AC)](https://tailwindcss.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-6.2.0-green)](https://www.mongodb.com/)
+[![Stripe](https://img.shields.io/badge/Stripe-14.3.0-purple)](https://stripe.com/)
 
-First, run the development server:
+Pizzata is a modern, full-stack food ordering platform built with Next.js, featuring a seamless ordering experience for customers and comprehensive management tools for restaurant owners.
 
+## ✨ Features
+
+- 🔐 **User Authentication** - Secure login and registration system
+- 🛒 **Shopping Cart** - Real-time cart management with flying animation
+- 💳 **Stripe Integration** - Secure payment processing
+- 📱 **Responsive Design** - Works perfectly on all devices
+- 🏪 **Restaurant Management** - Complete menu and order management system
+- 📦 **Order Tracking** - Real-time order status updates
+- 👤 **User Profiles** - Customizable user profiles with order history
+- 🖼️ **Image Upload** - AWS S3 integration for image storage
+- 🎯 **Category Management** - Organize menu items by categories
+
+## 🚀 Tech Stack
+
+- **Frontend:**
+  - Next.js 14
+  - React 18
+  - TailwindCSS
+  - Material-UI Components
+  - React Hot Toast
+  - Styled Components
+
+- **Backend:**
+  - MongoDB
+  - Next.js API Routes
+  - NextAuth.js
+  - AWS S3
+  - Stripe Payment Integration
+
+## 🛠️ Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/yourusername/pizzata.git
+cd pizzata
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+3. Set up environment variables:
+Create a `.env.local` file with the following variables:
+```env
+MONGODB_URI=your_mongodb_uri
+NEXTAUTH_SECRET=your_nextauth_secret
+STRIPE_SECRET_KEY=your_stripe_secret_key
+STRIPE_PUBLISHABLE_KEY=your_stripe_publishable_key
+AWS_ACCESS_KEY=your_aws_access_key
+AWS_SECRET_KEY=your_aws_secret_key
+AWS_REGION=your_aws_region
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+4. Run the development server:
+```bash
+npm run dev
+```
 
-## Learn More
+Visit [http://localhost:3000](http://localhost:3000) to see the application.
 
-To learn more about Next.js, take a look at the following resources:
+## 📱 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `/src/app` - Next.js pages and API routes
+- `/src/components` - Reusable React components
+- `/backend` - Backend models and configurations
+- `/public` - Static assets
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## 🔑 Key Features Explained
 
-## Deploy on Vercel
+### User Roles
+- **Customers** can browse menus, place orders, and track delivery
+- **Restaurant Owners** can manage menus, process orders, and track sales
+- **Admins** have full system access including user management
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Order Flow
+1. Customer browses menu and adds items to cart
+2. Customer proceeds to checkout with Stripe integration
+3. Restaurant receives order notification
+4. Order status updates in real-time
+5. Delivery tracking and confirmation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📫 Contact
+
+For any queries or support, please open an issue in the repository.
+
+---
+
+Made with ❤️ using Next.js and MongoDB
