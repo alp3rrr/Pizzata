@@ -1,6 +1,6 @@
 import { authOptions } from "@/app/api/auth/[...nextauth]/route";
 import { getServerSession } from "next-auth";
-const stripe = require('stripe')("sk_test_51Mz5jiEUOEGxRiBHOx52qFAmuZM8qOpBv3Zq5Dyws2wGsXk7nCSZw4YdgBy54nRAkT9lpDn7MpNUW0atoFkknkwI0010eDq1g1");
+const stripe = require('stripe')("use stripe key");
 
 export async function POST(req) {
     try {
