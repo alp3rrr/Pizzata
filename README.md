@@ -12,12 +12,10 @@ Pizzata is a modern, full-stack food ordering platform built with Next.js, featu
 
 - 🔐 **User Authentication** - Secure login and registration system
 - 🛒 **Shopping Cart** - Real-time cart management with flying animation
-- 💳 **Stripe Integration** - Secure payment processing
 - 📱 **Responsive Design** - Works perfectly on all devices
 - 🏪 **Restaurant Management** - Complete menu and order management system
 - 📦 **Order Tracking** - Real-time order status updates
 - 👤 **User Profiles** - Customizable user profiles with order history
-- 🖼️ **Image Upload** - AWS S3 integration for image storage
 - 🎯 **Category Management** - Organize menu items by categories
 
 ## 🚀 Tech Stack
